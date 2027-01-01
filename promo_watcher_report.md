@@ -1,6 +1,6 @@
 # Promo watcher — public AA/JetBlue sales
 
-Checked: `2027-01-01T20:34:38.252474+00:00`
+Checked: `2027-01-01T20:58:42.417532+00:00`
 
 Fare scanning is Google Flights only. This report covers public sale/promo
 announcements (not member-only fares).
