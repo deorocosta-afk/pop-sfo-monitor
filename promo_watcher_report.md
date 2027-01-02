@@ -1,6 +1,6 @@
 # Promo watcher — public AA/JetBlue sales
 
-Checked: `2027-01-02T17:32:03.485658+00:00`
+Checked: `2027-01-02T17:38:56.774257+00:00`
 
 Fare scanning is Google Flights only. This report covers public sale/promo
 announcements (not member-only fares).
@@ -10,7 +10,7 @@ announcements (not member-only fares).
 | Source | Airline | Status | Note |
 |---|---|---|---|
 | Google News: JetBlue sale/promo | B6 | OK | |
-| Google News: American Airlines sale/promo | AA | BLOCKED | |
+| Google News: American Airlines sale/promo | AA | OK | |
 | AA newsroom | AA | OK | |
 | JetBlue newsroom | B6 | OK | |
 | AA flight deals | AA | BLOCKED | |
